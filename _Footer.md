@@ -1,3 +1,3 @@
 
 ***
-Natolix, _fondateur de Compagnon_ avec l'aide de Hugxi, _cofondateur de Compagnon_
+De la part de Natolix et Hugxi, les fondateurs de Compagnon
