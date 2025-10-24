@@ -18,3 +18,9 @@ Ceci est une photo de notre page d'accueil de la version 2, visualisez bien.
 <img width="243" height="532" alt="image" src="https://github.com/user-attachments/assets/ab21ca8d-a3a2-4c33-9e2c-77381aaa103d" />
 
 Ceci est une photo de notre page d'accueil de la version 1, il y a beaucoup de trucs à changer. Non ?
+
+# Notre engagement à votre sécurité
+Nous sommes engagés pour votre sécurité, si vous trouvez n'importe quelle faille de sécurité majeure, signalez-le à compagnon@mail.com ou sur Discord à compagnonfr. (En espérant ne pas recevoir des messages concernant ça.)
+
+## Partage d'information à des sociétés tiers
+Nous ne partageons strictement rien avec des sociétés, des comptes, etc. Nous n'avons pas de serveurs pour stocker vos informations, et le projet est qu'en bêta.
