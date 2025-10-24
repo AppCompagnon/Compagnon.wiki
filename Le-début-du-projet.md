@@ -30,6 +30,8 @@ Ceci est une photo de notre page d'accueil de la version 2, visualisez bien.
 
 Ceci est une photo de notre page d'accueil de la version 1, il y a beaucoup de trucs à changer. Non ?
 
+***
+
 # Notre engagement à votre sécurité
 Nous sommes engagés pour votre sécurité, si vous trouvez n'importe quelle faille de sécurité majeure, signalez-le à compagnon@mail.com ou sur Discord à compagnonfr. (En espérant ne pas recevoir des messages concernant ça.)
 
