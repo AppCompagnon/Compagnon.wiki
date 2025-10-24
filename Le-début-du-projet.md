@@ -5,7 +5,7 @@ Premièrement, nous utilisons les produits, comptes ou applications suivantes po
 * GitHub (ressources open-source/publication des maj)
 * Papillon (grosse aide de leur part, merci !)
 * Twitter (https://x.com/AppCompagnon, publicité et posts)
-* Discord (communauté + idées, lien sur le post dans "Discussions")
+* Discord (https://dsc.gg/compagnon)
 
 ***
 # Notre effectif
