@@ -1,1 +1,1 @@
-Compagnon est entièrement open-source. Il ne partage **aucune** données à des serveurs tiers.
+Compagnon est entièrement open-source. Il ne partage **aucune** données à des serveurs tiers. [Plus d'informations.](https://github.com/AppCompagnon/Compagnon/wiki/Le-d%C3%A9but-du-projet#partage-dinformation-%C3%A0-des-soci%C3%A9t%C3%A9s-tiers)
