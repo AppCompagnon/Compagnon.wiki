@@ -1,0 +1,1 @@
+Vos données ne sont pas partagées à n'importe quelle instance. Nous bloquons cette décision jusqu'au 26 octobre 2029, signifiant qu'on ne peut pas la changer. Nous serons toujours engagés à garder vos données sécurisées.
