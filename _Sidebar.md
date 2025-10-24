@@ -1,0 +1,1 @@
+Compagnon est entièrement open-source. Il ne partage **aucune** données à des serveurs tiers.
