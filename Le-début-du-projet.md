@@ -8,6 +8,17 @@ Premièrement, nous utilisons les produits, comptes ou applications suivantes po
 * Discord (communauté + idées, lien sur le post dans "Discussions")
 
 ***
+# Notre effectif
+## Le fondateur
+Natolix est le fondateur de Compagnon, il gère l'équipe. _Il gère trop, nan ?_
+
+## Le cofondateur
+Hugxi est le cofondateur de Compagnon, il avait déjà des projets (qui pour une fois a fonctionné). Il était fondateur de beaucoup d'équipes auparavant. Aucun rapport avec Compagnon. _Et ouais, aucun rapport !_
+
+## Rejoignez l'équipe !
+Pour rejoindre l'équipe, [cliquez ici](https://dsc.gg/compagnon)
+
+***
 # Du côté de Figma
 Grâce à Figma (non, ce n'est pas une collaboration commerciale !), nous avons pu lancer notre prototype, aussi grâce à Figma qui est fait pour les prototypes !
 
